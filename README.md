@@ -1,6 +1,6 @@
 # X‑Port Search Network Call Architecture
 
-> **Scope**: This document describes every network call path for X‑Port’s Search platform across the two major subsystems: **Indexation** and **Search API**. It covers protocols, ports, authentication, typical payloads, sequence flows, timeouts/retries, and firewall/ingress rules. Replace `TODO:` items with environment‑specific values before sign‑off.
+> **Scope**: This document describes every network call path for X‑Port’s Search platform across the two major subsystems: **Indexation** and **Search API**.
 
 ---
 
